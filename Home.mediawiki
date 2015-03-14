@@ -125,11 +125,11 @@ using(var outFile = File.Create("myOutFile.tar.gz"))
 
 === What is _tar_? ===
 
-  * [http://en.wikipedia.org/wiki/Tar_(file_format)]
+[http://en.wikipedia.org/wiki/Tar_(file_format)]
 
-  * [http://www.gnu.org/software/tar/]
+[http://www.gnu.org/software/tar/]
 
-  * [http://www.linfo.org/tar.html]
+[http://www.linfo.org/tar.html]
 
 === License? ===
 
