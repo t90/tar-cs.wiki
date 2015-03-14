@@ -1,6 +1,6 @@
 ===News===
 
-Updated featured source to [https://tar-cs.googlecode.com/files/tar-cs_20140118.zip](tar-cs_20140118) including most recent source from version control.
+Updated featured source to https://tar-cs.googlecode.com/files/tar-cs_20140118.zip including most recent source from version control.
 
 Switched version control from SVN to GIT.
 
